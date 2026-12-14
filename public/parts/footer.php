@@ -14,12 +14,26 @@
         </svg>
         @royalmediakw <span aria-hidden="true">↗</span>
       </a>
-      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/royalmediakw/" data-instgrm-version="14">
-        <a href="https://www.instagram.com/royalmediakw/" target="_blank" rel="noopener noreferrer">View posts on Instagram</a>
-      </blockquote>
+      <div class="post-strip" tabindex="0" role="region" aria-label="Recent Instagram posts">
+        <?php foreach (['Latest posts', 'More posts'] as $label): ?>
+          <div class="post-row">
+            <iframe title="<?= $label ?> from @royalmediakw" loading="lazy"
+                    src="https://www.instagram.com/royalmediakw/embed/"
+                    width="540" height="582" scrolling="no" tabindex="-1"></iframe>
+          </div>
+        <?php endforeach ?>
+      </div>
     </section>
   </div>
 </footer>
-<script async src="https://www.instagram.com/embed.js"></script>
+<script>
+// Keep Instagram's three-column viewport fixed as the footer resizes.
+const rows = document.querySelectorAll('.post-row');
+const resizeRows = () => rows.forEach(row => {
+  row.querySelector('iframe').style.transform = 'scale(' + row.clientWidth / 540 + ')';
+});
+resizeRows();
+new ResizeObserver(resizeRows).observe(document.querySelector('.post-strip'));
+</script>
 </body>
 </html>

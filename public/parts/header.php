@@ -3,10 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <title><?= !empty($isServices) ? "Services | " : (!empty($isContact) ? "Contact | " : "") ?>Royal Media | Marketing Agency in Kuwait</title>
 <meta name="description" content="Marketing consultation, digital marketing and branding services for small to midsize businesses in Kuwait and across the Arabian Gulf.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body id="home">
 <header>
