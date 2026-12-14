@@ -40,7 +40,7 @@ require __DIR__ . '/parts/header.php';
       <p>We provide strategic marketing consultation to elevate your brand and connect with your audience effectively.</p>
       <img src="assets/consultation.webp" alt="Lounge with a laptop beside a charcoal sofa" loading="lazy">
     </article>
-    <a class="button" href="#overview">All Services</a>
+    <a class="button" href="services.php">All Services</a>
   </section>
   <section id="clients">
     <h2>Brands That Trust Us</h2>

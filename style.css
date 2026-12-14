@@ -76,3 +76,23 @@ small { margin-top:auto; font-weight:500 }
   .brands img { width:47% }
   .hero { background-size:cover,auto 100%; background-position:center,23% center }
 }
+
+.solutions { max-width:76.5rem; width:97%; margin:5rem auto 2.2rem }
+.solutions h1 { font-size:clamp(2rem,4vw,3rem); font-weight:600; margin-bottom:1rem }
+.solutions>p { max-width:36rem; margin:0 auto 2rem; color:#545765 }
+.solutions section { display:flex; background:#e7f5e8; min-height:22.5rem; margin-top:1.6rem }
+.solutions section div { flex:1; align-self:center; padding:1.5rem 2rem }
+.solutions h2 { font-size:1.62rem; font-weight:600; margin-bottom:1rem }
+.solutions section p { text-align:justify; color:#455064 }
+.solutions img { width:33%; object-fit:cover; height:auto; min-height:100%; aspect-ratio:1.1 }
+.solutions section:nth-of-type(2) { flex-direction:row-reverse; min-height:19rem }
+.solutions section:nth-of-type(2) img { width:34%; aspect-ratio:1.36 }
+.solutions section:last-child { min-height:21rem }
+.solutions section:last-child img { width:31.4%; aspect-ratio:1.15 }
+@media(max-width:860px) {
+  .solutions { width:92%; margin-top:2.5rem }
+  .solutions section, .solutions section:nth-of-type(2) { flex-direction:column }
+  .solutions section div { padding:1.5rem 1rem }
+  .solutions section p { text-align:left }
+  .solutions section:nth-of-type(n) img { width:100%; aspect-ratio:1.6; min-height:0 }
+}
