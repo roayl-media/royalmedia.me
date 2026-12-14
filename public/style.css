@@ -44,8 +44,10 @@ footer { background:#1a5c20; color:white; padding:2.8rem 1rem 2rem }
 .contact h2,small { font:700 .9rem Inter,sans-serif }
 .contact a { margin:1.5rem 0 2rem 2rem }
 small { margin-top:auto; font-weight:500 }
-.gallery { display:grid; grid-template-columns:repeat(7,1fr); gap:.5rem }
-.gallery img { aspect-ratio:1; object-fit:cover }
+.instagram { width:100%; max-width:540px; min-width:0; justify-self:end }
+.instagram>a { display:flex; gap:.6rem; align-items:center; width:fit-content; font-weight:600; margin-bottom:1rem }
+.instagram blockquote { margin:0; padding:1.5rem; border:1px solid #ffffff70; border-radius:.6rem; text-align:center }
+.instagram .instagram-media { box-sizing:border-box; min-width:0 !important; width:100% !important; max-width:100% !important }
 @media(max-width:1100px) {
   .button { padding:.8rem 1.2rem }
   nav { gap:1rem }
@@ -70,7 +72,7 @@ small { margin-top:auto; font-weight:500 }
   .footer-inner { grid-template-columns:1fr; gap:2rem }
   .contact { align-items:center }
   .contact a { margin:1rem }
-  .gallery { gap:.25rem }
+  .instagram { justify-self:center }
 }
 @media(max-width:500px) {
   .brands img { width:47% }
