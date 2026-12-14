@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title><?= !empty($isServices) ? "Services | " : (!empty($isContact) ? "Contact | " : "") ?>Royal Media | Marketing Agency in Kuwait</title>
 <meta name="description" content="Marketing consultation, digital marketing and branding services for small to midsize businesses in Kuwait and across the Arabian Gulf.">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body id="home">
 <header>
